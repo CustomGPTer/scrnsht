@@ -12,6 +12,31 @@
 
 Tap the see-through bubble over any app for a clean screenshot, with the status and navigation bars cropped off and saved straight to your gallery. Saved crops, a quick editor with blur, a timer, widgets and a quick-settings tile.
 
+### Taking the shot
+
+- **A floating bubble:** See-through, in any colour, size and shape. Drag it anywhere; it snaps to the edge and tucks half away when you leave it.
+- **Silent:** With the accessibility switch on there is no pop-up and no casting icon. Without it, ScrnSht falls back to Android's screen-cast method.
+- **A timer:** Counts down on the bubble itself, so you can open a menu or get a page ready.
+- **Shake to shoot:** Two quick shakes take a screenshot. Off unless you switch it on.
+
+### Cropping
+
+- **Bars off, automatically:** The status bar and the navigation bar are cut off as the shot is taken, but only when they are showing, so videos and games keep their edges.
+- **Saved crops:** Full screen, no bars, chat only, or your own, with extra cut off the top and bottom. Switch from the bubble's menu.
+- **PNG or JPG:** PNG keeps every pixel sharp. Files are named like ScrnSht_2026-11-21_20-15-32_WhatsApp.png.
+
+### After the shot
+
+- **Thumbnail with buttons:** Share, Edit or Delete straight away, or swipe it off the screen.
+- **A quick editor:** Crop, draw, highlight, arrows, text, and blur that turns names and numbers into squares. Saves a copy and keeps the original.
+- **Keeps out of the way:** Hides itself in apps you choose, in full-screen apps and while you are typing.
+
+### Shortcuts
+
+- **Quick-settings tile:** Turn the bubble on and off from the pull-down panel.
+- **Two widgets:** A one-tap screenshot button and a bubble on/off switch for the home screen.
+- **Notification buttons:** Take screenshot and Hide bubble, while the bubble is on.
+
 ## Download the ScrnSht APK
 
 - **Official download:** [torusapps.com/scrnsht](https://torusapps.com/scrnsht/), with the app's screens, release notes and privacy X-ray.
